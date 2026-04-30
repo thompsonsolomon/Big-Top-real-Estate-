@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0B0B0C;
+}
+
+body {
+  background-color: #0B0B0C;
+  color: #FFFFFF;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer components {
+  .transition-smooth {
+    @apply transition-all duration-300;
+  }
+
+  .hover-lift {
+    @apply hover:scale-[1.02] hover:opacity-80 transition-smooth cursor-pointer;
+  }
+}
