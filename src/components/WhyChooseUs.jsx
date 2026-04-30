@@ -29,7 +29,7 @@ const benefits = [
   },
   {
     id: 6,
-    title: 'Investment Guarantee',
+    title: 'Investment Guaranteed',
     description: 'Peace of mind with our satisfaction guarantee and post-purchase support.',
   },
 ];
